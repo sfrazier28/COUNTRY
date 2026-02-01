@@ -1,3 +1,4 @@
+#Simone Frazier CIS261 Country
 def display_menu():
     print("The Country List Program")
     print()
@@ -11,8 +12,8 @@ def display_menu():
 def create_country_dictionary():
     return {
         "US": "United States",
-        "CA": "Canada",
-        "IN": "India"
+        "JA": "Jamaica",
+        "SW": "Sweden"
     }
 
 def view_country(countries):
